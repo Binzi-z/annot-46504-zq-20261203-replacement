@@ -1,0 +1,26 @@
+{
+  "route": [
+    "A",
+    "B",
+    "C"
+  ],
+  "segments": [
+    {
+      "capacity": 2,
+      "travel": 5
+    },
+    {
+      "capacity": 1,
+      "travel": 7
+    }
+  ],
+  "parcels": [
+    {
+      "id": "p1",
+      "from": "A",
+      "to": "C",
+      "due": 14,
+      "transferAllowed": true
+    }
+  ]
+}
